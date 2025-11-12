@@ -1,6 +1,6 @@
 # 1.Escopo do projeto, (Do que trata o projeto?)
 Delimitar as caracteristicas do projeto. Descrever do que se trata deixando claro o contexto abordado.
-
+- O projeto visa melhorar o processo de administração por parte de uma instituição educacional no processamento e gerenciamento de infrações no instituto, visando a comunicação entre professores, alunos e pais, assim contribuindo para que os Direitos e Deveres sejam cumpridos de forma que a comunicação 
 # 2.Problema
 ## 2.1 Instrução de problema
 |   |   |
@@ -21,7 +21,9 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 ## 4.1 Perspectiva do produto
 
 ## 4.2 Resumo dos recursos
-
+|   |   |
+|---|---|
+|Requisitos | Descrição|
 # 5. Recursos do produto(funcionalidades)
 
 # 6.Restrições
