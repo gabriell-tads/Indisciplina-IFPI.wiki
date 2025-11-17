@@ -27,7 +27,7 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |Parte Interessada | Descrição|
 
 # 4.Visão Geral do produto
- - Acrescimos de funcionalidades a um software existente que garante uma melhor Organização das informações, além de proporcionar uma comunicação mais direta da instituição/Discentes e pais.
+ - Acrescentar funcionalidades a um software existente que permita uma melhor Organização das informações, além de proporcionar uma comunicação mais direta da instituição/Discentes e pais.
 
 ## 4.1 Perspectiva do produto
  - De uma perspectiva Geral, funcionalidades que garantam a Organização e a Comunicação entre os usúarios.
