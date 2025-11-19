@@ -56,8 +56,20 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 
 # 6.Casos de Uso
 ## 6.1 Diagrama de casos de uso
+ 
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/fdf97ca7-1215-421b-b259-ade4c4ea0edc" />
+
 
 ## 6.2 Fluxo de casos de uso
+
+1.Coordenador/Direção de ensino/professor podem aplicar a disciplina, Estes monitorados em uma hierarquia pela Direção de ensino que pode editar os dados.
+
+2.Ao ser aplicado a disciplina o Backup é automaticamente feito no sistema e além disso o que aplica a disciplina para não perder os papéis das documentações deverá escanear o documento e armazenar em uma pasta dentro do próprio Backup, o que facilita a busca e a impressão do documento se necessário para possível uso.
+
+3.Terá uma extensão a parte para agendamento de reunião com os pais do aluno.
+
+4.Ao ser aplicado a disciplina os pais logo são notificados via apps de mensagem.
+
 
 # 7.Restrições
 ## 7.1 Restrições de Design
