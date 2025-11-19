@@ -50,14 +50,21 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |Funcionalidade| Resumo|
 |Aplicar disciplina| Função de aplicar a disciplina de acordo com seu tipo ao aluno determinado aluno.|
 |Backup| Ao fazer cópia PDF do documento manual da disciplina armazenar em uma pasta, PDF no nome do aluno, evita perdas do documento.|
-|Mensagem direta| Ao ser enviado a disciplina para o aluno, seus pais são avisados via whatsApp ou outra rede de comunicação direta.| 
+|Mensagem direta| Ao ser enviado a disciplina para o aluno, seus pais são avisados via whatsApp ou outra rede de comunicação direta; pode ser enviado pelo coordenador e pelo setor pedagógico, mas a opção de anular, (uma espécie de revisão), é dada pelo setor pedagógico que monitora o caso.| 
 |Agendamento direto| Agendar reunião diretamente com os pais via mensagem direta.|
 
-# 6.Restrições
-## 6.1 Restrições de Design
 
-## 6.2 Restrições de Segurança
+# 6.Casos de Uso
+## 6.1 Diagrama de casos de uso
 
-## 6.3 Restrições de Metodologia, (Processos e Ferramentas).
+## 6.2 Fluxo de casos de uso
 
-## 7.Fluxo do processo (como funciona o sistema "UML-por extenso")
+# 7.Restrições
+## 7.1 Restrições de Design
+- Deve ser fácil tanto para a instituição quanto principalmente para os pais dos alunos.
+
+## 7.2 Restrições de Segurança
+- Todos os dados devem ser armazenados em sigilo e em total rigor para evitar perdas.
+
+## 7.3 Restrições de metodologia (processos e ferramentas)
+- O código da plataforma poderá ser livre para ajustes pela comunidade assim facilitando possíveis implementações e atualizações.
