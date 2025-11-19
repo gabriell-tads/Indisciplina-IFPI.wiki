@@ -19,25 +19,39 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |Comunicação| Pais não são notificados por seus filhos em alguns tipos de infração e quando são informados já se passou um certo tempo.|
 |Sobrecarga do Sistema| Os professores/coordenadores/setores muitas vezes são sobrecarregados o que ocasiona lentidão no processamento.|
 |Reuniões| Melhoria na organização e planejamento das reuniões.|
-|  | .|
+|Organização |O processo é manual o que pode ocasionar perdas de documentos .|
 
 # 3.Descrição da parte interessada e do usúario
 |   |   |
 |---|---|
-|Parte Interessada | Descrição|
+|Grupo de Gerenciamento do projeto| grupo de alunos que visam coordenar as funções propostas para desenvolvimento do projeto.|
+|Supervisor| Professor responsável por supervisionar o andamento das atividades no grupo de gerenciamento.|
+|Instituição| A instituição (professores/coordenadores/setores),usará o app/web para organizar e processar seus processos.|
+|Responsáveis pais| Ultilizarão o app para monitorar a vida acadêmica do seu filho.|
+|Alunos| Ultilizarão o app para ver seu histórico.|
 
 # 4.Visão Geral do produto
- - Acrescentar funcionalidades a um software existente que permita uma melhor Organização das informações, além de proporcionar uma comunicação mais direta da instituição/Discentes e pais.
+ - Software que permita uma melhor Organização/Gerenciamento das informações, além de proporcionar uma comunicação mais direta da instituição/Discentes e pais.
 
 ## 4.1 Perspectiva do produto
- - De uma perspectiva Geral, funcionalidades que garantam a Organização e a Comunicação entre os usúarios.
+ - O produto visa garantir uma organização de processos buscando não sobrecarregar um setor em específico mais de modo a dividir os processos para cada parte, de uma maneira comunicativa visa aproximar os usuários do produto para melhor gestão das tarefas. De uma ponto de vista de expansão o app pode sofrer alterações significativas, dependendo das necessidades, a modo de melhor gerenciamento e acréscimo de novas funcionalidades.
 
 ## 4.2 Resumo dos recursos
 |   |   |
 |---|---|
 |Requisitos | Descrição|
+|Gerenciamento/processamento| Feito de forma digital é a divisão das atividades em passos.| 
+|Organização dos dados| Organização das infrações de forma a não perder dados existentes, (Armazenando-os).|
+|Organização de Reuniões/comunicação| Pode ser feito de forma Digital usando plataformas online, Além de usar apps para garantia de comunicação direta da instituição e professor.|
 
 # 5. Recursos do produto(funcionalidades)
+|   |   |
+|---|---|
+|Funcionalidade| Resumo|
+|Aplicar disciplina| Função de aplicar a disciplina de acordo com seu tipo ao aluno determinado aluno.|
+|Backup| Ao fazer cópia PDF do documento manual da disciplina armazenar em uma pasta, PDF no nome do aluno, evita perdas do documento.|
+|Mensagem direta| Ao ser enviado a disciplina para o aluno, seus pais são avisados via whatsApp ou outra rede de comunicação direta.| 
+|Agendamento direto| Agendar reunião diretamente com os pais via mensagem direta.|
 
 # 6.Restrições
 ## 6.1 Restrições de Design
