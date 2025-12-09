@@ -1,16 +1,15 @@
 # 1.Escopo do projeto, (Do que trata o projeto?)
 Delimitar as caracteristicas do projeto. Descrever do que se trata deixando claro o contexto abordado.
 
-- De modo geral o projeto visa melhorar o processo de administração por parte de uma instituição educacional no processamento e gerenciamento de infrações aos discentes e garantia dos seus direitos e deveres no instituto, visando a comunicação entre professores, alunos e pais, assim contribuindo para que os Direitos e Deveres sejam cumpridos de forma que a comunicação entre sistema pais, alunos, e professores seja peça chaves na solução de conflitos.
+- De modo geral a escola enfrenta dificuldades no processo de administração, no processamento e gerenciamento de infrações aos discentes, sendo um processo lento, manual e que sobrecarrega o sistema, de maneira que pode causar perca de dados, volume excessivo no processamento destes dados, além de uma comunicação que não ajuda no processamento de informações já que ela é ponto chave entre docentes, discentes e responsáveis pais.
 
-# 2.Problema
 ## 2.1 Instrução de problema
 |   |   |
 |---|---|
-|**O problema é?** | Dificuldade na Comunicação entre professores, pais e discentes, e (mais), o gerenciamento de infrações da instituição. |
-|**O que afeta?** | afeta os pais que ficam desatualizados, alunos que não cumprem regras ou sofrem penalidades corretamente, instituição quanto ao processamento de infrações.|
-|**O impacto do problema é** | prejuízos aos pais que estão desatualizados quanto ao comportamento do seu filho na instituição ou não são notificados o que gera problemas com seus filhos quanto sua educação, instituição que não consegue processar e fica parada ou muitas vezes não consegue ou com atrasos toma uma direção.|
-|**Uma solução seria** | A criação de um sistema para a Notificação/Processamento/Gerenciamento/Organização de infrações dando a garantia de que o processamento seja feito com êxito e garanta a organização dos processos.| 
+|**O problema é?** | Dificuldade na Comunicação entre professores, pais e discentes, e o gerenciamento de infrações da instituição sendo manual e demorado. |
+|**O que afeta?** | afeta os pais que ficam desatualizados, discentes que burlam etapas no processamento das infrações, coordenadores e áreas da gestão que ficam sobrecarregadas, pode também ocasionar em perca de dados.|
+|**O impacto do problema é** | pode ocasionar perca de dados sendo estes essenciais para o processamento, impacta áreas da gestão que ficam sobrecarregadas, pais desatualizados no processo e quanto a vida do seu filho no ambiente escolar.|
+|**Uma solução seria** | A criação de um sistema para a Notificação/Processamento/Gerenciamento/Organização de infrações dando a garantia de que o processamento seja feito com êxito e garanta a organização dos processos por parte da instituição, conectando discentes, responsáveis e instituição.| 
 
 ## 2.2 problemas a serem resolvidos
 |   |   |
@@ -18,19 +17,19 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |Problema | Descrição|
 |Comunicação| Pais não são notificados por seus filhos em alguns tipos de infração e quando são informados já se passou um certo tempo.|
 |Desatualização| Contato muitas vezes não é atualizado pelos pais ou filhos o que acontece na maioria das vezes apenas em reuniões.|
-|Sobrecarga do Sistema| Os professores/coordenadores/setores muitas vezes são sobrecarregados o que ocasiona lentidão no processamento.|
-|Reuniões| Melhoria na organização e planejamento das reuniões.|
-|Organização |O processo é manual o que pode ocasionar perdas de documentos .|
-|Localização| Melhor processamento de busca do aluno em específico no sistema.|
+|Sobrecarga do Sistema| Os coordenadores  muitas vezes são sobrecarregados o que ocasiona lentidão no processamento.|
+|Reuniões| Melhoria na organização e planejamento das reuniões para com responsáveis.|
+|perca de dados |O processo é manual o que pode ocasionar perdas de documentos e informações relevantes.|
+|Localização no sistema | Busca do aluno em específico no sistema, filtrado por tipo de infrações, já que facilita a gestão dos administradores do instituto.|
 
 # 3.Descrição da parte interessada e do usuário
 |   |   |
 |---|---|
-|Grupo de Gerenciamento do projeto| grupo de alunos que visam coordenar as funções propostas para desenvolvimento do projeto.|
-|Supervisor| Professor responsável por supervisionar o andamento das atividades no grupo de gerenciamento.|
+|Grupo de Gerenciamento do projeto| Grupo de alunos que visam coordenar a atividade proposta para desenvolvimento do projeto.|
+|Supervisor| Professor responsável por supervisionar o andamento das atividades do grupo de gerenciamento do projeto.|
 |Instituição| A instituição (professores/coordenadores/setores),usará o aplicativo/web para organizar e processar seus processos.|
 |Responsáveis pais| Uma aplicação para monitorar a vida acadêmica do seu filho.|
-|Alunos| aplicação para ver seu histórico e visualizar o andamento de sua vida acadêmica.|
+|Alunos| Aplicação para ver seu histórico e visualizar o andamento de sua vida acadêmica.|
 
 # 4.Visão Geral do produto
  - Software que permita uma melhor Organização/Gerenciamento das informações, além de proporcionar uma comunicação mais direta da instituição/Discentes e pais.
