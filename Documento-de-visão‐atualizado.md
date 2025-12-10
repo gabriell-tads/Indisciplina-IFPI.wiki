@@ -42,34 +42,38 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |---|---|
 |Requisitos | Descrição|
 |Gerenciamento/processamento| Feito de forma digital.| 
-|Armazenamento dos dados| Organização das infrações de forma a não perder dados existentes, (Armazenando-os).|
+|Armazenar dados| Organização das infrações de forma a não perder dados existentes, (Armazenando-os).|
 |Organização de Reuniões/comunicação| Pode ser feito de forma Digital usando plataformas online, Além de usar aplicativos para garantia de comunicação direta da instituição e professor.|
+
+
 
 # 5. Recursos do produto(funcionalidades)
 |   |   |
 |---|---|
 |Funcionalidade| Resumo|
-|Aplicar disciplina| Função de aplicar a infração de acordo com seu tipo ao aluno determinado aluno.|
+|Aplicar infração| Função de aplicar a infração de acordo com seu tipo ao aluno determinado.|
 |Backup| Backup de documentos, PDF no nome do aluno, evita perdas do documento.|
-|Mensagem direta| Ao ser enviado a infração para o aluno, seus pais são avisados via whatsApp ou outra rede de comunicação direta; pode ser enviado pelo coordenador e pela Direção de ensino/Geral, mas a opção de anular, (uma espécie de revisão), é dada pela Direção de ensino que por sua vez tem a Direção geral que monitora o caso.| 
+|Mensagem direta| Ao ser enviado a infração para o aluno, seus pais são avisados via whattsapp ou outra rede de comunicação direta.| 
 |Agendamento direto| Agendar reunião diretamente com os pais via mensagem direta.|
-|Organização| Organizar infrações por tipo.|
+|Organização| Organizar infrações por tipo e em cada tipo ter uma lista de alunos referentes.|
+|auxilio para coordenador| Auxilia o coordenador na escolha da penalidade adequada para o aluno, segundo a infração cometida.|
+|conclusão| Concluir a infração após todas as etapas serem cumpridas.|
+|Assinaturas Digitais| Permitir assinatura digital de autoridades da instituição, coordenação/direção de ensino/direção geral.|
 
 # 6.Casos de Uso
 ## 6.1 Diagrama de casos de uso
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/3b018853-1323-4814-869b-8da14810b40d" />
-
+<img width="641" height="381" alt="Diagrama_casos_uso_Reformulado drawio" src="https://github.com/user-attachments/assets/9270dd8b-da2f-48e8-b579-c7a6908800b6" />
 
 ## 6.2 Fluxo de casos de uso
 
-1.Coordenador/Direção de ensino/professor podem aplicar a infração, Estes monitorados em uma hierarquia pela Direção de ensino e por sua vez pela Direção geral que pode editar os dados e monitorar o caso.
+1.Professor comunica infração, tipo, hora, aluno, e o sistema notifica pais responsáveis sobre possível infração, além de notificar o coordenador.
 
-2.Ao ser aplicado a infração o Backup é automaticamente feito no sistema e além disso o que aplica a disciplina para não perder os papéis das documentações deverá escanear o documento e armazenar em uma pasta dentro do próprio Backup, o que facilita a busca e a impressão do documento se necessário para possível uso. Estes documentos são armazenados por tipo de infração.
+2.Coordenador ou direção de ensino, direção geral após ser avisados notificam a infração (penalidade) no sistema, pais já notificados junto de seus filhos tem que assinar o documento.
 
-3.Terá uma extensão a parte para agendamento de reunião com os pais do aluno.
+3.Terá uma extensão a parte para agendamento de reunião com os pais do aluno, caso necessite.
 
-4.Ao ser aplicado a disciplina os pais logo são notificados via aplicativo de mensagem.
+4.A todas as etapas no processo de infrações serem feitas, uma mensagem é exibida para quem iniciou o processo.
 
 
 # 7.Restrições
