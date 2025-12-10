@@ -1,7 +1,7 @@
 # 1.Escopo do projeto, (Do que trata o projeto?)
 Delimitar as caracteristicas do projeto. Descrever do que se trata deixando claro o contexto abordado.
 
-- De modo geral a escola enfrenta dificuldades no processo de administração, no processamento e gerenciamento de infrações aos discentes, sendo um processo lento, manual e que sobrecarrega o sistema, de maneira que pode causar perca de dados, volume excessivo no processamento destes dados, além de uma comunicação que não ajuda no processamento de informações já que ela é ponto chave entre docentes, discentes e responsáveis pais.
+- De modo geral a escola enfrenta dificuldades no processo de administração, no processamento e gerenciamento de infrações aos Discentes, sendo um processo lento, manual e que sobrecarrega o sistema, de maneira que pode causar perca de dados, volume excessivo no processamento destes dados, além de uma comunicação que não ajuda no processamento de informações já que ela é ponto chave entre docentes, discentes e responsáveis pais.
 
 ## 2.1 Instrução de problema
 |   |   |
@@ -16,11 +16,11 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |---|---|
 |Problema | Descrição|
 |Comunicação| Pais não são notificados por seus filhos em alguns tipos de infração e quando são informados já se passou um certo tempo.|
-|Desatualização| Contato muitas vezes não é atualizado pelos pais ou filhos o que acontece na maioria das vezes apenas em reuniões.|
+|Desatualização| Comunicação muitas vezes não é atualizado pelos pais ou filhos o que acontece na maioria das vezes apenas em reuniões.|
 |Sobrecarga do Sistema| Os coordenadores  muitas vezes são sobrecarregados o que ocasiona lentidão no processamento.|
-|Reuniões| Melhoria na organização e planejamento das reuniões para com responsáveis.|
+|Reuniões| Melhoria na organização e planejamento das reuniões para com responsáveis, pois é relevante a comunicação entre responsáveis e instituto.|
 |perca de dados |O processo é manual o que pode ocasionar perdas de documentos e informações relevantes.|
-|Localização no sistema | Busca do aluno em específico no sistema, filtrado por tipo de infrações, já que facilita a gestão dos administradores do instituto.|
+|Localização no sistema | Busca do aluno em específico no sistema, já que e de difícil filtrar por tipo de infrações, isto facilita a gestão dos administradores do instituto.|
 
 # 3.Descrição da parte interessada e do usuário
 |   |   |
@@ -32,10 +32,10 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |Alunos| Aplicação para ver seu histórico e visualizar o andamento de sua vida acadêmica.|
 
 # 4.Visão Geral do produto
- - Software que permita uma melhor Organização/Gerenciamento das informações, além de proporcionar uma comunicação mais direta da instituição/Discentes e pais.
+ - Software que permita uma melhor Organização/Gerenciamento das infrações, além de proporcionar uma comunicação mais direta da instituição/Discentes e pais.
 
 ## 4.1 Perspectiva do produto
- - O produto visa garantir uma organização de processos buscando não sobrecarregar um setor em específico mais de modo a dividir os processos para cada parte, de uma maneira comunicativa visa aproximar os usuários do produto para melhor gestão das tarefas. De uma ponto de vista de expansão o aplicativo pode sofrer alterações significativas, dependendo das necessidades, a modo de melhor gerenciamento e acréscimo de novas funcionalidades.
+ - O produto visa garantir uma organização de processos buscando digitalizar um processo manual tornando-o rápido e organizado, além de uma maneira comunicativa visando aproximar os usuários do produto para melhor gestão das tarefas. De uma ponto de vista de sua expansão, o aplicativo pode sofrer alterações significativas dependendo das necessidades, a modo de melhor gerenciamento e acréscimo de novas funcionalidades.
 
 ## 4.2 Resumo dos recursos
 |   |   |
