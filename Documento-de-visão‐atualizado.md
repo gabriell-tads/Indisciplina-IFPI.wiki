@@ -1,14 +1,13 @@
 # 1.Escopo do projeto, (Do que trata o projeto?)
-Delimitar as caracteristicas do projeto. Descrever do que se trata deixando claro o contexto abordado.
 
-- De modo geral a escola enfrenta dificuldades no processo de administração, no processamento e gerenciamento de infrações aos Discentes, sendo um processo lento, manual e que sobrecarrega o sistema, de maneira que pode causar perca de dados, volume excessivo no processamento destes dados, além de uma comunicação que não ajuda no processamento de informações já que ela é ponto chave entre docentes, discentes e responsáveis pais.
+- De modo geral a escola enfrenta dificuldade no processamento e gerenciamento de infrações aos Discentes, sendo um processo lento, manual e que sobrecarrega o sistema, de maneira que pode causar perca de dados, volume excessivo no processamento destes dados, além de uma comunicação que não ajuda no processamento de informações já que ela é ponto chave entre docentes, discentes e responsáveis pais.
 
 ## 2.1 Instrução de problema
 |   |   |
 |---|---|
 |**O problema é?** | Dificuldade na Comunicação entre professores, pais e discentes, e o gerenciamento de infrações da instituição sendo manual e demorado. |
-|**O que afeta?** | afeta os pais que ficam desatualizados, discentes que burlam etapas no processamento das infrações, coordenadores e áreas da gestão que ficam sobrecarregadas, pode também ocasionar em perca de dados.|
-|**O impacto do problema é** | pode ocasionar perca de dados sendo estes essenciais para o processamento, impacta áreas da gestão que ficam sobrecarregadas, pais desatualizados no processo e quanto a vida do seu filho no ambiente escolar.|
+|**O que afeta?** | Afeta os pais que ficam desatualizados, discentes que burlam etapas no processamento das infrações, coordenadores e áreas da gestão que ficam sobrecarregadas, também ocasiona perca de dados.|
+|**O impacto do problema é** | Pode ocasionar perca de dados sendo estes essenciais para o processamento, impacta também áreas da gestão que ficam sobrecarregadas, pais desatualizados no processo e quanto a vida do seu filho no ambiente escolar.|
 |**Uma solução seria** | A criação de um sistema para a Notificação/Processamento/Gerenciamento/Organização de infrações dando a garantia de que o processamento seja feito com êxito e garanta a organização dos processos por parte da instituição, conectando discentes, responsáveis e instituição.| 
 
 ## 2.2 problemas a serem resolvidos
@@ -57,7 +56,7 @@ Delimitar as caracteristicas do projeto. Descrever do que se trata deixando clar
 |Agendamento direto| Agendar reunião diretamente com os pais via mensagem direta.|
 |Organização| Organizar infrações por tipo e em cada tipo ter uma lista de alunos referentes.|
 |auxilio para coordenador| Auxilia o coordenador na escolha da penalidade adequada para o aluno, segundo a infração cometida.|
-|conclusão| Concluir a infração após todas as etapas serem cumpridas.|
+|Finalização| Concluir a infração após todas as etapas serem cumpridas.|
 |Assinaturas Digitais| Permitir assinatura digital de autoridades da instituição, coordenação/direção de ensino/direção geral.|
 
 # 6.Casos de Uso
